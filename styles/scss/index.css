@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  color: blue;
+}
+
+nav {
+  display: flex;
+  justify-content: end;
+  height: 20px;
+  width: 100%;
+  background-color: #fdfafa;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+nav a {
+  padding-right: 20px;
+  font-size: 20px;
+  color: #6d6161;
+}
+nav #nav-title {
+  margin-right: auto;
+  padding-left: 20px;
+  color: rgb(71, 145, 120);
+}
+
+#hero-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 400px;
+  background-color: black;
+}
+
+#search-bar {
+  height: 20px;
+  padding-left: 10px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  background-color: #fdfafa;
+  color: rgb(71, 145, 120);
+}
+
+#search-input {
+  width: 400px;
+}
+
+#search-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 32px;
+  width: 40px;
+  background-color: rgb(71, 145, 120);
+  color: #fdfafa;
+}
+
+#latest-videos {
+  padding: 20px;
+  margin-top: 20px;
+  display: flex;
+}
+#latest-videos h3 {
+  color: rgb(71, 145, 120);
+}
+#latest-videos p {
+  font-size: 15px;
+  margin-left: auto;
+  color: rgb(71, 145, 120);
+}
+
+.grid-container {
+  padding: 20px;
+  display: grid;
+  gap: 20px;
+  padding: 20px;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+#grid-item1 {
+  background-color: gray;
+  height: 200px;
+}/*# sourceMappingURL=index.css.map */
