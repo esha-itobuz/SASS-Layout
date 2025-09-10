@@ -113,7 +113,7 @@ nav #nav-title {
   background-color: orange;
   grid-area: Content5;
 }
-.grid-container .footer {
+.grid-container .content6 {
   background-color: gray;
   grid-area: Footer;
 }
@@ -134,7 +134,7 @@ nav #nav-title {
   background-color: rgb(71, 145, 120);
   color: #fdfafa;
   padding: 10px;
-  border-radius: 5px;
+  border-radius: 3px;
   border: rgb(71, 145, 120) solid 1px;
 }
 
@@ -142,7 +142,7 @@ nav #nav-title {
   background-color: rgb(71, 145, 120);
   color: #fdfafa;
   padding: 10px;
-  border-radius: 5px;
+  border-radius: 3px;
   border: rgb(71, 145, 120) solid 1px;
   margin-left: auto;
 }
@@ -151,7 +151,7 @@ nav #nav-title {
   background-color: rgb(71, 145, 120);
   color: #fdfafa;
   padding: 10px;
-  border-radius: 5px;
+  border-radius: 3px;
   border: rgb(71, 145, 120) solid 1px;
 }
 
@@ -160,6 +160,18 @@ nav #nav-title {
   padding: 10px;
   border-radius: 5px;
   border: rgb(71, 145, 120) solid 1px;
+}
+
+footer {
+  display: flex;
+  height: 350px;
+  background-color: #cbc5c5;
+  padding: 20px;
+}
+
+#left-footer {
+  width: 50%;
+  padding: 15px;
 }
 
 /*# sourceMappingURL=index.css.map */
