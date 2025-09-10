@@ -1,6 +1,7 @@
 * {
   margin: 0;
   padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
 
 h1 {
@@ -10,21 +11,22 @@ h1 {
 nav {
   display: flex;
   justify-content: end;
-  height: 20px;
-  width: 100%;
+  height: 2rem;
   background-color: #fdfafa;
-  padding-top: 20px;
-  padding-bottom: 20px;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
 }
-
 nav a {
-  padding-right: 20px;
-  font-size: 20px;
+  padding-right: 2rem;
+  font-size: 1.25rem;
   color: #6d6161;
+}
+nav a:hover {
+  text-decoration: underline red;
 }
 nav #nav-title {
   margin-right: auto;
-  padding-left: 20px;
+  padding-left: 2rem;
   color: rgb(71, 145, 120);
 }
 
@@ -32,15 +34,13 @@ nav #nav-title {
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 400px;
+  height: 40vh;
   background-color: black;
+  width: 100%;
 }
 
 #search-bar {
-  height: 20px;
-  padding-left: 10px;
-  padding-top: 10px;
-  padding-bottom: 10px;
+  height: 2rem;
   display: flex;
   flex-direction: row;
   justify-content: center;
@@ -48,40 +48,46 @@ nav #nav-title {
   background-color: #fdfafa;
   color: rgb(71, 145, 120);
 }
-
-#search-input {
-  width: 400px;
+#search-bar #search-input {
+  padding-left: 1rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  height: 0.5rem;
+  width: 40vw;
+  min-width: 12rem;
+  max-width: 30rem;
+  font-size: 1rem;
 }
 
 #search-icon {
   display: flex;
   justify-content: center;
   align-items: center;
-  font-size: 32px;
-  width: 40px;
+  font-size: 2rem;
+  width: 2.5rem;
   background-color: rgb(71, 145, 120);
   color: #fdfafa;
 }
 
 #latest-videos {
-  padding: 20px;
-  margin-top: 20px;
+  padding: 2rem;
+  margin-top: 2rem;
   display: flex;
 }
 #latest-videos h3 {
   color: rgb(71, 145, 120);
 }
 #latest-videos p {
-  font-size: 15px;
+  font-size: 0.875rem;
   margin-left: auto;
   color: rgb(71, 145, 120);
 }
 
 .grid-container {
-  padding: 20px;
+  padding: 2rem;
   min-height: 100vh;
   display: grid;
-  gap: 10px;
+  gap: 1rem;
   grid-template-areas: "Header1 Header1 Header1 Header1" "Sidebar Content1 Content2 Content3" "Sidebar Content4 Content4 Content4" "Sidebar Content5 Content5 Content5" "Footer Footer Footer Footer";
   grid-template-columns: 1fr 1fr 1fr 1fr;
 }
@@ -120,58 +126,110 @@ nav #nav-title {
 
 .page-nav {
   display: flex;
-  padding: 20px;
+  justify-content: space-between;
+  padding: 2rem;
 }
 
 #pages {
-  gap: 5px;
+  gap: 0.5rem;
   justify-content: center;
   align-items: center;
-  margin-left: auto;
 }
 
 #prev-button {
   background-color: rgb(71, 145, 120);
   color: #fdfafa;
-  padding: 10px;
-  border-radius: 3px;
-  border: rgb(71, 145, 120) solid 1px;
+  padding: 1rem;
+  border-radius: 0.25rem;
+  border: rgb(71, 145, 120) solid 0.0625rem;
+  font-size: 1rem;
 }
 
 #next-button {
   background-color: rgb(71, 145, 120);
   color: #fdfafa;
-  padding: 10px;
-  border-radius: 3px;
-  border: rgb(71, 145, 120) solid 1px;
-  margin-left: auto;
+  padding: 1rem;
+  border-radius: 0.25rem;
+  border: rgb(71, 145, 120) solid 0.0625rem;
+  font-size: 1rem;
 }
 
 #page-no-active {
   background-color: rgb(71, 145, 120);
   color: #fdfafa;
-  padding: 10px;
-  border-radius: 3px;
-  border: rgb(71, 145, 120) solid 1px;
+  padding: 1rem;
+  border-radius: 0.25rem;
+  border: rgb(71, 145, 120) solid 0.0625rem;
+  font-size: 1rem;
 }
 
 #page-no {
   color: #0e0d0d;
-  padding: 10px;
-  border-radius: 5px;
-  border: rgb(71, 145, 120) solid 1px;
+  padding: 1rem;
+  border-radius: 0.3125rem;
+  border: rgb(71, 145, 120) solid 0.0625rem;
+  font-size: 1rem;
 }
 
 footer {
   display: flex;
-  height: 350px;
+  height: 35vh;
   background-color: #cbc5c5;
-  padding: 20px;
+  padding-left: 10vw;
+  padding-right: 10vw;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
 }
 
 #left-footer {
   width: 50%;
-  padding: 15px;
+  padding: 2rem;
+}
+#left-footer h2 {
+  margin-bottom: 2rem;
+  color: rgb(71, 145, 120);
+}
+#left-footer p {
+  color: #7a7272;
+}
+
+#right-footer {
+  padding: 2rem;
+}
+#right-footer h2 {
+  margin-bottom: 2rem;
+  color: rgb(71, 145, 120);
+}
+
+#right-footer-head {
+  display: flex;
+}
+
+#icons {
+  display: flex;
+  height: 2.5rem;
+  gap: 0.5rem;
+  padding-left: 8vw;
+  border-radius: 0.25rem;
+}
+
+#icon1, #icon2, #icon3, #icon4 {
+  width: 2.5rem;
+}
+
+#right-footer-content {
+  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 10vw;
+}
+
+#right-footer-left, #right-footer-right {
+  flex-direction: column;
+}
+#right-footer-left p, #right-footer-right p {
+  color: #7a7272;
+  margin-bottom: 0.3125rem;
 }
 
 /*# sourceMappingURL=index.css.map */
